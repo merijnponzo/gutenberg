@@ -529,7 +529,7 @@ describe( 'SyncManager', () => {
 			mockProviderCreator.mockImplementation(
 				async (
 					_objectType: string,
-					_objectId: string,
+					_objectId: string | null,
 					ydoc: Y.Doc
 				) => {
 					capturedDoc = ydoc;
@@ -582,7 +582,7 @@ describe( 'SyncManager', () => {
 			mockProviderCreator.mockImplementation(
 				async (
 					_objectType: string,
-					_objectId: string,
+					_objectId: string | null,
 					ydoc: Y.Doc
 				) => {
 					capturedDoc = ydoc;
@@ -626,7 +626,7 @@ describe( 'SyncManager', () => {
 			mockProviderCreator.mockImplementation(
 				async (
 					_objectType: string,
-					_objectId: string,
+					_objectId: string | null,
 					ydoc: Y.Doc
 				) => {
 					capturedDoc = ydoc;
@@ -674,7 +674,7 @@ describe( 'SyncManager', () => {
 			mockProviderCreator.mockImplementation(
 				async (
 					_objectType: string,
-					_objectId: string,
+					_objectId: string | null,
 					ydoc: Y.Doc
 				) => {
 					capturedDoc = ydoc;
@@ -723,7 +723,7 @@ describe( 'SyncManager', () => {
 			mockProviderCreator.mockImplementation(
 				async (
 					_objectType: string,
-					_objectId: string,
+					_objectId: string | null,
 					ydoc: Y.Doc
 				) => {
 					capturedDoc = ydoc;

@@ -1,0 +1,1 @@
+import{r as n,j as t,c as e}from"./iframe-8EAZKkpm.js";function l(o,r){const{className:a,colorValue:s,...c}=o;return t("span",{className:e("component-color-indicator",a),style:{background:s},ref:r,...c})}const i=n.forwardRef(l);export{i as C};

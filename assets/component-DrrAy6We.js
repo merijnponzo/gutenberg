@@ -1,0 +1,1 @@
+import{j as r}from"./iframe-8EAZKkpm.js";import{u as s,c}from"./use-context-system-E80hc6yR.js";import{u as n}from"./hook-Czzeq4S5.js";import{V as l}from"./component-CzfiJGTE.js";function x(o){const e=s(o,"FlexBlock");return n({isBlock:!0,...e})}function m(o,e){const t=x(o);return r(l,{...t,ref:e})}const k=c(m,"FlexBlock");export{k as F};

@@ -1,0 +1,1 @@
+import{r as i}from"./iframe-8EAZKkpm.js";import{u as o}from"./useRender-CKmAP9WX.js";import{m as l}from"./useRenderElement-DFqO_SD_.js";const n={"visually-hidden":"_visually-hidden_1q0i8_4"},p=i.forwardRef(function({render:e,...s},r){return o({render:e,ref:r,props:l({className:n["visually-hidden"]},s)})});export{p as V};

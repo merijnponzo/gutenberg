@@ -1,0 +1,1 @@
+import{r as s}from"./iframe-8EAZKkpm.js";let c=0;function r(l){const e=document.scrollingElement||document.body;l&&(c=e.scrollTop);const t=l?"add":"remove";e.classList[t]("lockscroll"),document.documentElement.classList[t]("lockscroll"),l||(e.scrollTop=c)}let o=0;function u(){return s.useEffect(()=>(o===0&&r(!0),++o,()=>{o===1&&r(!1),--o}),[]),null}export{u as S};

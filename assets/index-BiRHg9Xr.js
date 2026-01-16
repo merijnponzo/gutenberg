@@ -1,0 +1,1 @@
+import{f as s,j as a,r as l,c as t}from"./iframe-8EAZKkpm.js";function d({label:e,children:n}){return s("div",{className:"components-panel__header",children:[e&&a("h2",{children:e}),n]})}function i({header:e,className:n,children:r},c){const o=t(n,"components-panel");return s("div",{className:o,ref:c,children:[e&&a(d,{label:e}),r]})}const m=l.forwardRef(i);export{m as P};

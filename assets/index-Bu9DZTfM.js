@@ -1,0 +1,1 @@
+import{j as i}from"./iframe-8EAZKkpm.js";function n(l){const{shortcut:t,className:r}=l;if(!t)return null;let a,e;return typeof t=="string"&&(a=t),t!==null&&typeof t=="object"&&(a=t.display,e=t.ariaLabel),i("span",{className:r,"aria-label":e,children:a})}export{n as S};

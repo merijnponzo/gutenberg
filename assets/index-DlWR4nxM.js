@@ -1,0 +1,1 @@
+import"./index-Bw2HDcVB.js";import{u as r}from"./index-B9h_Bf_8.js";import{s}from"./index-DwnKRB9l.js";import{u}from"./lock-unlock-DP7RHcMb.js";import{u as i}from"./index-Bc4LJ9ul.js";function p(...t){const{clientId:o=null}=r();return i(e=>u(e(s)).getBlockSettings(o,...t),[o,...t])}export{p as u};

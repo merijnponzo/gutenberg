@@ -1,0 +1,3 @@
+import{f as a,j as r}from"./iframe-8EAZKkpm.js";import{i as n}from"./index-QxmLDtIk.js";import{t as p}from"./tip-DyE5P6fP.js";import"./preload-helper-Zf8nSx-t.js";import"./index-B1qErmAE.js";function o(t){const{children:s}=t;return a("div",{className:"components-tip",children:[r(n,{icon:p}),r("p",{children:s})]})}const f={component:o,title:"Components/Feedback/Tip",id:"components-tip",argTypes:{children:{control:{type:"text"}}},parameters:{controls:{expanded:!0},docs:{canvas:{sourceState:"shown"}}}},c=t=>r(o,{...t}),e=c.bind({});e.args={children:"An example tip"};e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`args => {
+  return <Tip {...args} />;
+}`,...e.parameters?.docs?.source}}};export{e as Default,f as default};

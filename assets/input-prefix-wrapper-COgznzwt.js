@@ -1,0 +1,1 @@
+import{j as o}from"./iframe-8EAZKkpm.js";import{P as n}from"./input-base-c_5WHtX4.js";import{c as p,u as f}from"./use-context-system-E80hc6yR.js";function i(r,e){const t=f(r,"InputControlPrefixWrapper");return o(n,{...t,isPrefix:!0,ref:e})}const u=p(i,"InputControlPrefixWrapper");export{u as I};

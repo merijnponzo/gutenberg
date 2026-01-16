@@ -1,0 +1,1 @@
+import{j as o}from"./iframe-8EAZKkpm.js";import{u as e}from"./hook-CU8NIJNH.js";import{c}from"./use-context-system-E80hc6yR.js";import{V as a}from"./component-CzfiJGTE.js";function s(t,r){const n=e(t);return o(a,{as:"span",...n,ref:r})}const i=c(s,"Truncate");export{i as T};

@@ -1,0 +1,1 @@
+import{j as m}from"./iframe-8EAZKkpm.js";import{u as r}from"./hook-Czzeq4S5.js";import{c as n}from"./use-context-system-E80hc6yR.js";import{V as s}from"./component-CzfiJGTE.js";function c(e,t){const o=r(e);return m(s,{...o,ref:t})}const a=n(c,"FlexItem");export{a as F};

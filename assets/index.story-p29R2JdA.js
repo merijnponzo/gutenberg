@@ -1,0 +1,63 @@
+import{e as k,r as D,j as i,f as b,F as $}from"./iframe-8EAZKkpm.js";import{a as n}from"./default-i18n-DPbERzeR.js";import{u as Q}from"./index-C2M1HtH8.js";import{B as O}from"./index-BfkDvmD8.js";import{R as K}from"./index-BMZdfVja.js";import{u as Y,p as Z,U as J}from"./index-H_tujzmD.js";import{B as ee}from"./index-CgNIRpbm.js";import{C as te}from"./index-DAWKH83z.js";import{s as B}from"./space-CjrGwnR-.js";import{H as oe}from"./component-96HaOQFt.js";import{s as ie}from"./sprintf-CXbjGC2q.js";import{T as ne}from"./component-DPh-FIbF.js";import{T as se}from"./component-5oI39z3r.js";import{m as re}from"./deprecated-36px-size-D8eD3A_0.js";import{S as H}from"./component-DlgZOL0Q.js";import{F as ae}from"./component-Ca7vI7RK.js";import{F as w}from"./component-CSiKPn9W.js";import{s as le}from"./settings-C-iHxiwS.js";import"./preload-helper-Zf8nSx-t.js";import"./index-Bo2Vpf4E.js";import"./index-BOsF03Ms.js";import"./index-Bu9DZTfM.js";import"./cubic-bezier-DUnoK79W.js";import"./T6C2RYFI-C8iePsm-.js";import"./LVA2YJMS-BHqXx0lr.js";import"./LMDWO4NN-Deovs2V6.js";import"./floating-ui.utils.dom-BlKqeV2W.js";import"./dropdown-motion-BuMQU1CT.js";import"./index-BYt0gLO6.js";import"./index-B1qErmAE.js";import"./component-DLSH3yDD.js";import"./use-context-system-E80hc6yR.js";import"./index-DSWQeHms.js";import"./is-plain-object-BJ3z7EOF.js";import"./index-BtJmv7lM.js";import"./index-CK8hcbFu.js";import"./component-CzfiJGTE.js";import"./index-CizcxelG.js";import"./index-DFn5yQze.js";import"./emotion-react.browser.esm-nWjvuyr4.js";import"./index-DhC1P3KA.js";import"./input-base-c_5WHtX4.js";import"./component-DOXqNcUb.js";import"./hook-CyCpyPsf.js";import"./names-BarMHYgS.js";import"./config-values-CkVNYk_w.js";import"./colors-values-BSq3yUT9.js";import"./index-CWa7Pedq.js";import"./hook-CU8NIJNH.js";import"./values-CtPxXHrl.js";import"./base-control-styles-BpcxPBU1.js";import"./font-Cck9kG94.js";import"./box-sizing-DDIeAART.js";import"./rtl-Ba76vBsq.js";import"./use-deprecated-props-BokcF_Hx.js";import"./use-gesture-react.esm-DJWtDY94.js";import"./actions-elSjqZJg.js";import"./with-ignore-ime-events-BK39a-UH.js";import"./plus-ByWgujUf.js";import"./reset-BR-ZjzdT.js";import"./use-controlled-state-97sVGsDz.js";import"./strings-CD_v4-GZ.js";import"./index-DAjBkLea.js";import"./item-BW6C4UC2.js";import"./index-QxmLDtIk.js";import"./chevron-down-PGgOprq2.js";import"./input-suffix-wrapper-B1p7hlwQ.js";import"./chevron-down-C4hCMJG-.js";import"./select-popover-DY9_VBRa.js";import"./VEVQD5MH-Bjbih2Ow.js";import"./P2CTZE2T-BCk0_KPX.js";import"./ITI7HKP4-CgE8o5zb.js";import"./QYJ6MIDR-DvHDIuUJ.js";import"./KPEX55MY-1prjOqXq.js";import"./T7VMP3TM-GiPaPbhT.js";import"./check-C_GFZYoR.js";import"./hook-DX-4iDra.js";import"./get-valid-children-DrY2_Y3G.js";import"./context-Cy08FpOA.js";import"./use-responsive-value-897ekoG2.js";import"./index-DhQN_Ts6.js";import"./radio-group-Cnd5oeGn.js";import"./NLEBE274-B9rcNWas.js";import"./use-controlled-value-bLr3dyfm.js";import"./use-animated-offset-rect-OU7hpvWF.js";import"./index-CF6nvs7O.js";import"./index-jUOJsozX.js";import"./hook-Czzeq4S5.js";const me=k("fieldset",{target:"e8tqeku4"})({name:"k2q51s",styles:"border:0;margin:0;padding:0;display:contents"}),ue=k(oe,{target:"e8tqeku3"})("height:",B(4),";"),pe=k(O,{target:"e8tqeku2"})("margin-top:",B(-1),";"),ce=k(ee.VisualLabel,{target:"e8tqeku1"})("display:flex;gap:",B(1),";justify-content:flex-start;margin-bottom:0;"),de=k(te,{target:"e8tqeku0"})({name:"anvx77",styles:".components-custom-select-control__item .components-custom-select-control__item-hint{width:100%;}"});function ge(t){return/^[\d\.]+(px|em|rem|vw|vh|%|svw|lvw|dvw|svh|lvh|dvh|vi|svi|lvi|dvi|vb|svb|lvb|dvb|vmin|svmin|lvmin|dvmin|vmax|svmax|lvmax|dvmax)?$/i.test(String(t))}function Se(t){if(t.hint)return t.hint;if(ge(t.size))return String(t.size)}const L={key:"default",name:n("Default"),value:void 0},ze=t=>{const{__next40pxDefaultSize:l,fontSizes:r,value:d,size:m,valueMode:u="literal",onChange:a}=t,p=[L,...r.map(e=>{const s=Se(e);return{key:e.slug,name:e.name||e.slug,value:e.size,hint:s}})],c=D.useMemo(()=>{if(d===void 0)return L;if(u==="slug"){const e=p.find(s=>s.key===d);if(e)return e}return p.find(e=>e.value===d)??L},[d,u,p]);return i(de,{__next40pxDefaultSize:l,__shouldNotWarnDeprecated36pxSize:!0,className:"components-font-size-picker__select",label:n("Font size"),hideLabelFromVision:!0,describedBy:ie(n("Currently selected font size: %s"),c.name),options:p,value:c,showSelectedHint:!0,onChange:({selectedItem:e})=>{const s=e.key==="default"?void 0:r.find(P=>P.slug===e.key);a(e.value,s)},size:m})},fe=[n("S"),n("M"),n("L"),n("XL"),n("XXL")],he=[n("Small"),n("Medium"),n("Large"),n("Extra Large"),n("Extra Extra Large")],ve=t=>{const{fontSizes:l,value:r,valueMode:d="literal",__next40pxDefaultSize:m,size:u,onChange:a}=t,p=r?d==="slug"?String(r):l.filter(s=>s.size===r).length>1?void 0:l.find(s=>s.size===r)?.slug:void 0;return i(se,{__next40pxDefaultSize:m,__shouldNotWarnDeprecated36pxSize:!0,label:n("Font size"),hideLabelFromVision:!0,value:p,onChange:c=>{if(c===void 0)a(void 0);else{const e=l.find(s=>s.slug===String(c));e&&a(e.size,e)}},isBlock:!0,size:u,children:l.map((c,e)=>i(ne,{value:c.slug,label:fe[e],"aria-label":c.name||he[e],showTooltip:!0},c.slug))})},xe=["px","em","rem","vw","vh"],_e=5,q=(t,l)=>{const{__next40pxDefaultSize:r=!1,fallbackFontSize:d,fontSizes:m=[],disableCustomFontSizes:u=!1,onChange:a,size:p="default",units:c=xe,value:e,valueMode:s="literal",withSlider:P=!1,withReset:G=!0}=t,N=Q(q,"font-size-picker-label"),U=Y({availableUnits:c}),R=(()=>{if(e)return s==="slug"?m.find(o=>o.slug===e):m.find(o=>o.size===e)})(),X=!!e&&!R,[E,y]=D.useState(X),W=s==="slug"?R?.size:e;let z;if(!u&&E?z="custom":z=m.length>_e?"select":"togglegroup",m.length===0&&u)return null;const f=typeof W=="string"||typeof m[0]?.size=="string",[V,T]=Z(W,U),M=!!T&&["em","rem","vw","vh"].includes(T),j=e===void 0;return re({componentName:"FontSizePicker",__next40pxDefaultSize:r,size:p}),b(me,{ref:l,className:"components-font-size-picker","aria-labelledby":N,children:[i(H,{children:b(ue,{className:"components-font-size-picker__header",children:[i(ce,{id:N,children:n("Font size")}),!u&&i(pe,{label:z==="custom"?n("Use size preset"):n("Set custom size"),icon:le,onClick:()=>y(!E),isPressed:z==="custom",size:"small"})]})}),b("div",{children:[z==="select"&&i(ze,{__next40pxDefaultSize:r,fontSizes:m,value:e,valueMode:s,disableCustomFontSizes:u,size:p,onChange:(o,F)=>{a?.(o===void 0?void 0:f?o:Number(o),F)},onSelectCustom:()=>y(!0)}),z==="togglegroup"&&i(ve,{fontSizes:m,value:e,valueMode:s,__next40pxDefaultSize:r,size:p,onChange:(o,F)=>{a?.(o===void 0?void 0:f?o:Number(o),F)}}),z==="custom"&&b(ae,{className:"components-font-size-picker__custom-size-control",children:[i(w,{isBlock:!0,children:i(J,{__next40pxDefaultSize:r,__shouldNotWarnDeprecated36pxSize:!0,label:n("Font size"),labelPosition:"top",hideLabelFromVision:!0,value:f?`${V??""}${T??""}`:W,onChange:o=>{y(!0),a?.(o===void 0||o===""?void 0:f?o:parseInt(o,10))},size:p,units:f?U:[],min:0})}),P&&i(w,{isBlock:!0,children:i(H,{marginX:2,marginBottom:0,children:i(K,{__next40pxDefaultSize:r,__shouldNotWarnDeprecated36pxSize:!0,className:"components-font-size-picker__custom-input",label:n("Font size"),hideLabelFromVision:!0,value:V,initialPosition:d,withInputField:!1,onChange:o=>{y(!0),a?.(o===void 0?void 0:f?o+(T??"px"):o)},min:0,max:M?10:100,step:M?.1:1})})}),G&&i(w,{children:i(O,{disabled:j,accessibleWhenDisabled:!0,onClick:()=>{a?.(void 0)},variant:"secondary",__next40pxDefaultSize:!0,size:p==="__unstable-large"||t.__next40pxDefaultSize?"default":"small",children:n("Reset")})})]})]})]})},I=D.forwardRef(q),{fn:Fe}=__STORYBOOK_MODULE_TEST__,io={title:"Components/FontSizePicker",component:I,argTypes:{value:{control:!1},units:{control:"inline-check",options:["px","em","rem","vw","vh"]}},args:{onChange:Fe()},parameters:{controls:{expanded:!0},docs:{canvas:{sourceState:"shown"}}}},_=({value:t,onChange:l,...r})=>{const[d,m]=D.useState(t);return i(I,{__next40pxDefaultSize:!0,...r,value:d,onChange:u=>{m(u),l?.(u)}})},A=({fontSizes:t,...l})=>b($,{children:[i("h2",{children:"Fewer font sizes"}),i(_,{...l,fontSizes:t?.slice(0,4)}),i("h2",{children:"More font sizes"}),i(_,{...l,fontSizes:t})]}),g=_.bind({});g.args={__next40pxDefaultSize:!0,disableCustomFontSizes:!1,fontSizes:[{name:"Small",slug:"small",size:12},{name:"Normal",slug:"normal",size:16},{name:"Big",slug:"big",size:26}],value:16,withSlider:!1};const C=_.bind({});C.args={...g.args,fallbackFontSize:16,value:void 0,withSlider:!0};const h=_.bind({});h.args={...g.args,disableCustomFontSizes:!0};const S=_.bind({});S.args={...g.args,fontSizes:[{name:"Tiny",slug:"tiny",size:8},{name:"Small",slug:"small",size:12},{name:"Normal",slug:"normal",size:16},{name:"Big",slug:"big",size:26},{name:"Bigger",slug:"bigger",size:30},{name:"Huge",slug:"huge",size:36}],value:8};const v=A.bind({});v.args={...S.args,fontSizes:S.args.fontSizes?.map(t=>({...t,size:`${t.size}px`})),value:"8px"};const x=A.bind({});x.args={...g.args,fontSizes:[{name:"Small",slug:"small",size:"clamp(1.75rem, 3vw, 2.25rem)"},{name:"Medium",slug:"medium",size:"1.125rem"},{name:"Large",slug:"large",size:"1.7rem"},{name:"Extra Large",slug:"extra-large",size:"1.95rem"},{name:"Extra Extra Large",slug:"extra-extra-large",size:"2.5rem"},{name:"Huge",slug:"huge",size:"2.8rem"}],value:"1.125rem"};g.parameters={...g.parameters,docs:{...g.parameters?.docs,source:{originalSource:`({
+  value,
+  onChange,
+  ...props
+}) => {
+  const [fontSize, setFontSize] = useState(value);
+  return <FontSizePicker __next40pxDefaultSize {...props} value={fontSize} onChange={nextValue => {
+    setFontSize(nextValue);
+    onChange?.(nextValue);
+  }} />;
+}`,...g.parameters?.docs?.source}}};C.parameters={...C.parameters,docs:{...C.parameters?.docs,source:{originalSource:`({
+  value,
+  onChange,
+  ...props
+}) => {
+  const [fontSize, setFontSize] = useState(value);
+  return <FontSizePicker __next40pxDefaultSize {...props} value={fontSize} onChange={nextValue => {
+    setFontSize(nextValue);
+    onChange?.(nextValue);
+  }} />;
+}`,...C.parameters?.docs?.source}}};h.parameters={...h.parameters,docs:{...h.parameters?.docs,source:{originalSource:`({
+  value,
+  onChange,
+  ...props
+}) => {
+  const [fontSize, setFontSize] = useState(value);
+  return <FontSizePicker __next40pxDefaultSize {...props} value={fontSize} onChange={nextValue => {
+    setFontSize(nextValue);
+    onChange?.(nextValue);
+  }} />;
+}`,...h.parameters?.docs?.source},description:{story:"With custom font sizes disabled via the `disableCustomFontSizes` prop, the user will\nonly be able to pick one of the predefined sizes passed in `fontSizes`.",...h.parameters?.docs?.description}}};S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`({
+  value,
+  onChange,
+  ...props
+}) => {
+  const [fontSize, setFontSize] = useState(value);
+  return <FontSizePicker __next40pxDefaultSize {...props} value={fontSize} onChange={nextValue => {
+    setFontSize(nextValue);
+    onChange?.(nextValue);
+  }} />;
+}`,...S.parameters?.docs?.source},description:{story:"When there are more than 5 font size options, the UI is no longer a toggle group.",...S.parameters?.docs?.description}}};v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`({
+  fontSizes,
+  ...props
+}) => {
+  return <>
+            <h2>Fewer font sizes</h2>
+            <FontSizePickerWithState {...props} fontSizes={fontSizes?.slice(0, 4)} />
+
+            <h2>More font sizes</h2>
+            <FontSizePickerWithState {...props} fontSizes={fontSizes} />
+        </>;
+}`,...v.parameters?.docs?.source},description:{story:"When units like `px` are specified explicitly, it will be shown as a label hint.",...v.parameters?.docs?.description}}};x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`({
+  fontSizes,
+  ...props
+}) => {
+  return <>
+            <h2>Fewer font sizes</h2>
+            <FontSizePickerWithState {...props} fontSizes={fontSizes?.slice(0, 4)} />
+
+            <h2>More font sizes</h2>
+            <FontSizePickerWithState {...props} fontSizes={fontSizes} />
+        </>;
+}`,...x.parameters?.docs?.source},description:{story:"The label hint will not be shown if it is a complex CSS value. Some examples of complex CSS values\nin this context are CSS functions like `calc()`, `clamp()`, and `var()`.",...x.parameters?.docs?.description}}};export{g as Default,x as WithComplexCSSValues,h as WithCustomSizesDisabled,S as WithMoreFontSizes,C as WithSlider,v as WithUnits,io as default};

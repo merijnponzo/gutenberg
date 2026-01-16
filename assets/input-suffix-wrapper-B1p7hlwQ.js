@@ -1,0 +1,1 @@
+import{j as n}from"./iframe-8EAZKkpm.js";import{P as p}from"./input-base-c_5WHtX4.js";import{c as e,u as f}from"./use-context-system-E80hc6yR.js";function u(r,o){const t=f(r,"InputControlSuffixWrapper");return n(p,{...t,ref:o})}const x=e(u,"InputControlSuffixWrapper");export{x as I};

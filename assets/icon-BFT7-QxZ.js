@@ -1,0 +1,1 @@
+import{r as s,j as a}from"./iframe-8EAZKkpm.js";import{S as c}from"./index-B1qErmAE.js";const i=s.forwardRef(function({icon:o,size:r=24,...t},n){return a(c,{ref:n,fill:"currentColor",...o.props,...t,width:r,height:r})});export{i as I};

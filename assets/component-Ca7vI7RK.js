@@ -1,0 +1,1 @@
+import{j as e}from"./iframe-8EAZKkpm.js";import{a as i,F as l}from"./context-Cy08FpOA.js";import{c}from"./use-context-system-E80hc6yR.js";import{V as m}from"./component-CzfiJGTE.js";function x(o,r){const{children:t,isColumn:n,...s}=i(o);return e(l.Provider,{value:{flexItemDisplay:n?"block":void 0},children:e(m,{...s,ref:r,children:t})})}const d=c(x,"Flex");export{d as F};

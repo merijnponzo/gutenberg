@@ -1,0 +1,1 @@
+import{t as n,a as l}from"./index-Dtg_aZQ5.js";import{d as t}from"./index-C9o5vZkq.js";import{r as e,a as r}from"./iframe-8EAZKkpm.js";function d(o,a){return e.useContext(n)?r.jsx(l,{ref:a,...o.toggleProps,children:s=>r.jsx(t,{...o,popoverProps:{...o.popoverProps},toggleProps:s})}):r.jsx(t,{...o})}var u=e.forwardRef(d),b=u;export{b as t};

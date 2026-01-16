@@ -1,0 +1,1 @@
+import{j as r}from"./iframe-8EAZKkpm.js";import{u as n}from"./hook-CyCpyPsf.js";import{c as s}from"./use-context-system-E80hc6yR.js";import{V as c}from"./component-CzfiJGTE.js";function m(t,o){const e=n(t);return r(c,{as:"span",...e,ref:o})}const i=s(m,"Text");export{i as T};

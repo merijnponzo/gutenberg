@@ -1,0 +1,1 @@
+import{r as a,j as l}from"./iframe-8EAZKkpm.js";import{C as p}from"./component-5oI39z3r.js";function s(t,e){const{label:o,...r}=t,n=r["aria-label"]||o;return l(p,{...r,"aria-label":n,ref:e,children:o})}const f=a.forwardRef(s);export{f as T};

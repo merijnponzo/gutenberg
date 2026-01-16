@@ -1,0 +1,1 @@
+import{r as o,j as s,e as c}from"./iframe-8EAZKkpm.js";const a=c("div",{target:"e19lxcc00"})("");function i({as:e,...r},t){return s(a,{as:e,ref:t,...r})}const d=Object.assign(o.forwardRef(i),{selector:".components-view"});export{d as V};
